@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Colors */
+  --color-azure-radiance: #007ee5;
+  --color-slate-gray: #7b8994;
+
+  /* Secondary Colors */
+  --color-river-bed: #47525d;
+  --color-mako: #3d464d;
+
+  /* Accent Colors */
+  --color-light-gray: #f7f5f2;
+  --color-dark-charcoal: #1e1919;
+
+  /* General Background and Foreground */
+  --background: var(--color-light-gray); /* Light Gray for background */
+  --foreground: var(--color-dark-charcoal); /* Dark Charcoal for text */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-mako); /* Mako for dark background */
+    --foreground: var(--color-light-gray); /* Light Gray for dark text */
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Apply primary color to buttons and key actions */
+.btn-primary {
+  background-color: var(--color-azure-radiance);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #006ac2; /* A slightly darker shade of Azure Radiance for hover */
+}
+
+/* Apply secondary colors for backgrounds and text */
+.bg-slate-gray {
+  background-color: var(--color-slate-gray);
+}
+
+.text-slate-gray {
+  color: var(--color-slate-gray);
+}
+
+.bg-river-bed {
+  background-color: var(--color-river-bed);
+}
+
+.text-river-bed {
+  color: var(--color-river-bed);
+}
+
+/* Apply accent colors */
+.bg-light-gray {
+  background-color: var(--color-light-gray);
+}
+
+.text-dark-charcoal {
+  color: var(--color-dark-charcoal);
+}
+
+/* Specific styles for icons and other elements */
+.icon-azure-radiance {
+  color: var(--color-azure-radiance);
+}
+
+.icon-red {
+  color: #ef4444; /* Keeping red for delete actions */
+}
+
+.icon-yellow {
+  color: #eab308; /* Keeping yellow for rename actions */
+}
+
+.icon-green {
+  color: #22c55e; /* Keeping green for file icons */
+}
